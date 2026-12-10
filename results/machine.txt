@@ -1,0 +1,4 @@
+cpu_count: 2
+platform: Linux-6.18.44-fc-v726-x86_64-with-glibc2.39
+mpi: MPICH Version: 5.0.2
+python: 3.13.18
